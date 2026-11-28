@@ -1,0 +1,1450 @@
+{
+  "id": "A-PASSING-TD-OVER-POLICY-FOLLOW-THROUGH-v1",
+  "owner": "A",
+  "coordinator": "C",
+  "status": "RETAINED_BINDINGS_READY;EXACT_OVER_SELECTED_CONTROL_VIEW_PENDING_ACTIVE_ALLOCATION",
+  "frozen_result_commit": "ff8ea1c81f5337be1468870e6c50b7c532d28179",
+  "frozen_roster_commit": "76abe34f69baaab948a3ff9a8e59232e33594571",
+  "source_report": "reports/abc-championship/shared-game-sim-01/A-follow-through-01/RESULTS_V1.json",
+  "coordinator_protocol_observed": "NickNicky19/NFL-forecasting-NGS-C@da04664cef34635aa1e8a9385f8707e09ec0667b:reports/abc-championship/CURRENT_PROTOCOL.json",
+  "scope": {
+    "season": 2026,
+    "weeks": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "role": "QB",
+    "book_source_tag": "dk",
+    "available_per_nominee": 90,
+    "available_games": 45,
+    "available_player_games": 90,
+    "decided_per_nominee": 74,
+    "unknown_per_nominee": 16,
+    "W4_games": 2,
+    "W8_W9": "58 source cases unavailable for each A nominee; not filled",
+    "source_tier": "Retained actual offers; exposed current-vintage reconstruction; original issue/quote clocks and venue settlement not authenticated; main/alternate status not promoted"
+  },
+  "nominees": [
+    {
+      "output_id": "pass_td__COUNT_A_MEAN",
+      "target": "pass_td",
+      "method": "COUNT_A_MEAN",
+      "product": "mean_objective_point",
+      "procedure_version": "f8607aa99a94c7c1c9ab5c89599e07eba9b15527749b092b225f368032881e83",
+      "side_rule": "STRICT_POINT_CROSSING; point>actual retained line=OVER; point<line=UNDER; equality=ABSTAIN",
+      "Over_policy": "Take the already-recorded OVER decisions only; select before outcome availability; retain selected unknowns",
+      "source_point_semantics": "Corrected original point, not legacy_point, median, bare model or all-NaN mean field"
+    },
+    {
+      "output_id": "pass_td__CATBOOST_MEDIUM",
+      "target": "pass_td",
+      "method": "CATBOOST_MEDIUM",
+      "product": "mean_objective_point",
+      "procedure_version": "5b0be2edbbf34431088bb9165e89ac7188dd3d6a4c7be0b29030f5541ecdb3f2",
+      "side_rule": "STRICT_POINT_CROSSING; point>actual retained line=OVER; point<line=UNDER; equality=ABSTAIN",
+      "Over_policy": "Take the already-recorded OVER decisions only; select before outcome availability; retain selected unknowns",
+      "source_point_semantics": "Exact saved typed point sibling; not an arbitrary-line probability law"
+    },
+    {
+      "output_id": "pass_td__LEAF_CDF",
+      "target": "pass_td",
+      "method": "LEAF_CDF",
+      "product": "mean",
+      "procedure_version": "82c7d2a748188a6f546639e15e34e35cf396143b9190d6b423734f3565258c04",
+      "side_rule": "STRICT_POINT_CROSSING; point>actual retained line=OVER; point<line=UNDER; equality=ABSTAIN",
+      "Over_policy": "Take the already-recorded OVER decisions only; select before outcome availability; retain selected unknowns",
+      "source_point_semantics": "Exact saved typed point sibling; not an arbitrary-line probability law"
+    }
+  ],
+  "controls": {
+    "W0": "Literal saved adj",
+    "W1": "Literal saved proj when source=model and finite; otherwise preserve original adjusted fallback",
+    "side_rule": "Strict point crossing with equality abstention",
+    "additional": [
+      "ALWAYS_OVER",
+      "ALWAYS_UNDER",
+      "Other frozen A nominee points on named masks"
+    ]
+  },
+  "origin_contract": {
+    "base_fit": "Earlier annual 2019-2025 fits; recorded 2026 training cutoff 2026-09-01T00:00:00Z",
+    "base_fit_latest_training_available": "2026-01-12T01:20:00Z",
+    "query_history": "Reconstructed seven-day information admission before game-time ordering",
+    "retained_clock_fields": [
+      "cutoff_utc",
+      "source_issue_time_UTC"
+    ],
+    "clock_rule": "Original field values and unknowns retained; no authenticated original issuance implied",
+    "information": "Football/prior inputs; not automatically provider-assisted S-P"
+  },
+  "bindings": {
+    "original_forecast_archive_SHA256": "753970f359a5089286dde4c7ace6eeeb02c82b59eed07a50fd8ecc797eec8c33",
+    "original_forecast_member": "FORECASTS.parquet",
+    "original_forecast_member_SHA256": "7d849d60902a2aa0a4922dd1ba0d09d4e0a21290cb5121e48279c6f54349e23f",
+    "identity_SHA256": "94c8746a2287d680bef096d7b2bde843c1528d5250d1d1bb9658e46a2c81daed",
+    "saved_adapter_path": "reports/abc-championship/shared-game-sim-01/A/SAVED_POINT_BINDING_ADAPTER_V1.py",
+    "saved_adapter_SHA256": "8a31dda9deafb1062cbfc9da8458cd239eb772a166c035e411ecbf6cf7477e34",
+    "completed_raw_grades_SHA256": "26a84b232e67a69983c772aae4f8102223e70afa16a03eee72364a11f3db63d9",
+    "completed_raw_grade_bytes": 338572,
+    "completed_raw_grade_records": 24170,
+    "completed_raw_dtype": [
+      [
+        "case",
+        "<u2"
+      ],
+      [
+        "arm",
+        "|u1"
+      ],
+      [
+        "point",
+        "<f8"
+      ],
+      [
+        "side",
+        "|u1"
+      ],
+      [
+        "status",
+        "|u1"
+      ],
+      [
+        "fallback",
+        "|u1"
+      ]
+    ],
+    "full_frame_case_order_SHA256": "e294f866a27347cf07685cc5eb92c91ee73ec9491fb959b763d62f5676fc4e95",
+    "full_A_forecast_map_SHA256": "a36de94b0c3b63a790534e3829d45d233ef5d781d34096dbcb99cb49e2275102",
+    "canonical_views": {
+      "comparison_inputs/benchmarks.jsonl": {
+        "bytes": 839521,
+        "sha256": "2d9c9c1d505dbd0afc380b9ff9b7eeb7a98023da71a7691bcd14faf7a246bb86"
+      },
+      "comparison_inputs/cases.jsonl": {
+        "bytes": 2956863,
+        "sha256": "19ccf34b3037e1790ee3b2bf61d3357f33e63916779c2f36023a232f6a66ea18"
+      },
+      "grading_only/outcomes.v1.jsonl": {
+        "bytes": 1347519,
+        "sha256": "666885cbdc2ae7551f637b3d4a6999f15c07db956861f3f0374fad9c91b3a5ad"
+      }
+    },
+    "outcome_version": "NFL-WEBSITE-PINNED-STATISTICAL-OUTCOME-v1",
+    "commitment_scope": "Full 3474-case order and full 6258-forecast map are existing commitments, not new passing-TD or Over-list commitments. Protected bodies remain A-local."
+  },
+  "retained_public_result_fields": [
+    "eligible",
+    "available",
+    "selected",
+    "over_wins",
+    "over_losses",
+    "under_wins",
+    "under_losses",
+    "unknown_selected",
+    "unknown_eligible",
+    "push",
+    "point_tie_abstain",
+    "unavailable_by_code",
+    "fallback_by_code",
+    "selected_games",
+    "available_unique_player_games",
+    "numeric"
+  ],
+  "weekly_vector_schema": "First element is week/venue;then record_fields except finalnumeric. Weekly/source numerical metrics retained privately.",
+  "retained_records": [
+    {
+      "output_id": "pass_td__COUNT_A_MEAN",
+      "full_declared_W4_W9": [
+        148,
+        90,
+        90,
+        28,
+        11,
+        23,
+        12,
+        16,
+        33,
+        0,
+        0,
+        {
+          "4": 58
+        },
+        {
+          "0": 90
+        },
+        45,
+        90,
+        {
+          "MAE": 0.683614231060139,
+          "MSE": 0.8310346557783849,
+          "bias": -0.32080804426237847,
+          "n": 74,
+          "p95_absolute_error": 1.9281473041235593
+        }
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "0": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          9,
+          4,
+          7,
+          5,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          10,
+          2,
+          6,
+          4,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          8,
+          3,
+          9,
+          3,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "pass_td__CATBOOST_MEDIUM",
+      "full_declared_W4_W9": [
+        148,
+        90,
+        90,
+        28,
+        11,
+        23,
+        12,
+        16,
+        33,
+        0,
+        0,
+        {
+          "4": 58
+        },
+        {
+          "0": 90
+        },
+        45,
+        90,
+        {
+          "MAE": 0.7069545757197285,
+          "MSE": 0.8867609678025498,
+          "bias": -0.34460562534270806,
+          "n": 74,
+          "p95_absolute_error": 2.021232834536622
+        }
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "0": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          8,
+          3,
+          8,
+          6,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          11,
+          2,
+          6,
+          3,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          8,
+          4,
+          8,
+          3,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "pass_td__LEAF_CDF",
+      "full_declared_W4_W9": [
+        148,
+        90,
+        90,
+        26,
+        13,
+        21,
+        14,
+        16,
+        33,
+        0,
+        0,
+        {
+          "4": 58
+        },
+        {
+          "0": 90
+        },
+        45,
+        90,
+        {
+          "MAE": 0.7081284039452622,
+          "MSE": 0.8794715042761936,
+          "bias": -0.32918080128776345,
+          "n": 74,
+          "p95_absolute_error": 2.0159322340653287
+        }
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "0": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          7,
+          5,
+          6,
+          7,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          10,
+          2,
+          6,
+          4,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          8,
+          4,
+          8,
+          3,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "0": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "W0",
+      "full_declared_W4_W9": [
+        148,
+        148,
+        146,
+        31,
+        14,
+        38,
+        31,
+        32,
+        33,
+        0,
+        2,
+        {},
+        {
+          "3": 148
+        },
+        74,
+        148,
+        {
+          "MAE": 0.7762608695652173,
+          "MSE": 1.144458260869565,
+          "bias": -0.37800000000000006,
+          "n": 115,
+          "p95_absolute_error": 2.153
+        }
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "3": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          9,
+          1,
+          10,
+          5,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "3": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          7,
+          3,
+          5,
+          7,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "3": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          27,
+          6,
+          3,
+          9,
+          4,
+          5,
+          5,
+          0,
+          1,
+          {},
+          {
+            "3": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "W1",
+      "full_declared_W4_W9": [
+        148,
+        148,
+        148,
+        34,
+        17,
+        35,
+        29,
+        33,
+        33,
+        0,
+        0,
+        {},
+        {
+          "4": 148
+        },
+        74,
+        148,
+        {
+          "MAE": 0.7504347826086957,
+          "MSE": 1.045215652173913,
+          "bias": -0.38208695652173913,
+          "n": 115,
+          "p95_absolute_error": 2.086
+        }
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "4": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          9,
+          3,
+          8,
+          5,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "4": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          8,
+          3,
+          5,
+          6,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "4": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          7,
+          4,
+          8,
+          4,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "4": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "ALWAYS_OVER",
+      "full_declared_W4_W9": [
+        148,
+        148,
+        148,
+        63,
+        52,
+        0,
+        0,
+        33,
+        33,
+        0,
+        0,
+        {},
+        {
+          "6": 148
+        },
+        74,
+        148,
+        null
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "6": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          14,
+          11,
+          0,
+          0,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "6": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          14,
+          8,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "6": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          11,
+          12,
+          0,
+          0,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "6": 28
+          },
+          14,
+          null
+        ]
+      ]
+    },
+    {
+      "output_id": "ALWAYS_UNDER",
+      "full_declared_W4_W9": [
+        148,
+        148,
+        148,
+        0,
+        0,
+        52,
+        63,
+        33,
+        33,
+        0,
+        0,
+        {},
+        {
+          "6": 148
+        },
+        74,
+        148,
+        null
+      ],
+      "W4_W7_weekly": [
+        [
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          {},
+          {
+            "6": 4
+          },
+          2,
+          null
+        ],
+        [
+          5,
+          30,
+          30,
+          30,
+          0,
+          0,
+          11,
+          14,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "6": 30
+          },
+          15,
+          null
+        ],
+        [
+          6,
+          28,
+          28,
+          28,
+          0,
+          0,
+          8,
+          14,
+          6,
+          6,
+          0,
+          0,
+          {},
+          {
+            "6": 28
+          },
+          14,
+          null
+        ],
+        [
+          7,
+          28,
+          28,
+          28,
+          0,
+          0,
+          12,
+          11,
+          5,
+          5,
+          0,
+          0,
+          {},
+          {
+            "6": 28
+          },
+          14,
+          null
+        ]
+      ]
+    }
+  ],
+  "W4_W7_own_lists_from_published_weekly_arithmetic": [
+    {
+      "procedure": "pass_td__COUNT_A_MEAN",
+      "over": {
+        "wins": 28,
+        "losses": 11,
+        "decided": 39
+      },
+      "under": {
+        "wins": 23,
+        "losses": 12,
+        "decided": 35
+      },
+      "combined": {
+        "wins": 51,
+        "losses": 23,
+        "decided": 74
+      },
+      "selected_unknown_side_split": "NOT_RETAINED_IN_PUBLIC_SUMMARY"
+    },
+    {
+      "procedure": "pass_td__CATBOOST_MEDIUM",
+      "over": {
+        "wins": 28,
+        "losses": 11,
+        "decided": 39
+      },
+      "under": {
+        "wins": 23,
+        "losses": 12,
+        "decided": 35
+      },
+      "combined": {
+        "wins": 51,
+        "losses": 23,
+        "decided": 74
+      },
+      "selected_unknown_side_split": "NOT_RETAINED_IN_PUBLIC_SUMMARY"
+    },
+    {
+      "procedure": "pass_td__LEAF_CDF",
+      "over": {
+        "wins": 26,
+        "losses": 13,
+        "decided": 39
+      },
+      "under": {
+        "wins": 21,
+        "losses": 14,
+        "decided": 35
+      },
+      "combined": {
+        "wins": 47,
+        "losses": 27,
+        "decided": 74
+      },
+      "selected_unknown_side_split": "NOT_RETAINED_IN_PUBLIC_SUMMARY"
+    },
+    {
+      "procedure": "W0",
+      "over": {
+        "wins": 23,
+        "losses": 9,
+        "decided": 32
+      },
+      "under": {
+        "wins": 25,
+        "losses": 16,
+        "decided": 41
+      },
+      "combined": {
+        "wins": 48,
+        "losses": 25,
+        "decided": 73
+      },
+      "known_point_tie_abstentions": 1,
+      "selected_unknown": 16
+    },
+    {
+      "procedure": "W1",
+      "over": {
+        "wins": 25,
+        "losses": 12,
+        "decided": 37
+      },
+      "under": {
+        "wins": 22,
+        "losses": 15,
+        "decided": 37
+      },
+      "combined": {
+        "wins": 47,
+        "losses": 27,
+        "decided": 74
+      },
+      "known_point_tie_abstentions": 0,
+      "selected_unknown": 16
+    }
+  ],
+  "existing_broad_pair_fields": [
+    "A",
+    "B",
+    "category",
+    "n",
+    "games",
+    "weeks",
+    "A_wins",
+    "B_wins",
+    "difference_wins",
+    "difference_rate",
+    "A_only_correct",
+    "B_only_correct",
+    "direction_disagreements",
+    "game95_rate"
+  ],
+  "existing_broad_pairs": [
+    [
+      "pass_td__COUNT_A_MEAN",
+      "W0",
+      "pass_td",
+      73,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      50,
+      48,
+      2,
+      0.0273972602739726,
+      12,
+      10,
+      22,
+      [
+        -0.11850106685633001,
+        0.15716165413533834
+      ]
+    ],
+    [
+      "pass_td__COUNT_A_MEAN",
+      "W1",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      47,
+      4,
+      0.05405405405405406,
+      10,
+      6,
+      16,
+      [
+        -0.06412337662337661,
+        0.15789473684210525
+      ]
+    ],
+    [
+      "pass_td__COUNT_A_MEAN",
+      "ALWAYS_OVER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      40,
+      11,
+      0.14864864864864866,
+      23,
+      12,
+      35,
+      [
+        0.012187500000000018,
+        0.2972972972972973
+      ]
+    ],
+    [
+      "pass_td__COUNT_A_MEAN",
+      "ALWAYS_UNDER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      34,
+      17,
+      0.22972972972972974,
+      28,
+      11,
+      39,
+      [
+        0.05193140193140194,
+        0.3972602739726027
+      ]
+    ],
+    [
+      "pass_td__CATBOOST_MEDIUM",
+      "W0",
+      "pass_td",
+      73,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      50,
+      48,
+      2,
+      0.0273972602739726,
+      13,
+      11,
+      24,
+      [
+        -0.125,
+        0.17149068322981362
+      ]
+    ],
+    [
+      "pass_td__CATBOOST_MEDIUM",
+      "W1",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      47,
+      4,
+      0.05405405405405406,
+      10,
+      6,
+      16,
+      [
+        -0.06759070714550167,
+        0.17142857142857143
+      ]
+    ],
+    [
+      "pass_td__CATBOOST_MEDIUM",
+      "ALWAYS_OVER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      40,
+      11,
+      0.14864864864864866,
+      23,
+      12,
+      35,
+      [
+        0,
+        0.30666666666666664
+      ]
+    ],
+    [
+      "pass_td__CATBOOST_MEDIUM",
+      "ALWAYS_UNDER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      34,
+      17,
+      0.22972972972972974,
+      28,
+      11,
+      39,
+      [
+        0.0410958904109589,
+        0.41333333333333333
+      ]
+    ],
+    [
+      "pass_td__LEAF_CDF",
+      "W0",
+      "pass_td",
+      73,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      46,
+      48,
+      -2,
+      -0.0273972602739726,
+      12,
+      14,
+      26,
+      [
+        -0.19184741248097412,
+        0.11764705882352941
+      ]
+    ],
+    [
+      "pass_td__LEAF_CDF",
+      "W1",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      47,
+      47,
+      0,
+      0,
+      9,
+      9,
+      18,
+      [
+        -0.125,
+        0.12
+      ]
+    ],
+    [
+      "pass_td__LEAF_CDF",
+      "ALWAYS_OVER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      47,
+      40,
+      7,
+      0.0945945945945946,
+      21,
+      14,
+      35,
+      [
+        -0.05196514012303486,
+        0.2466609589041095
+      ]
+    ],
+    [
+      "pass_td__LEAF_CDF",
+      "ALWAYS_UNDER",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      47,
+      34,
+      13,
+      0.17567567567567569,
+      26,
+      13,
+      39,
+      [
+        -0.02631578947368421,
+        0.3590277777777777
+      ]
+    ],
+    [
+      "pass_td__COUNT_A_MEAN",
+      "pass_td__CATBOOST_MEDIUM",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      51,
+      0,
+      0,
+      3,
+      3,
+      6,
+      [
+        -0.06414473684210525,
+        0.06756756756756757
+      ]
+    ],
+    [
+      "pass_td__COUNT_A_MEAN",
+      "pass_td__LEAF_CDF",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      47,
+      4,
+      0.05405405405405406,
+      4,
+      0,
+      4,
+      [
+        0.013153622693096377,
+        0.10962709284627088
+      ]
+    ],
+    [
+      "pass_td__CATBOOST_MEDIUM",
+      "pass_td__LEAF_CDF",
+      "pass_td",
+      74,
+      42,
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      51,
+      47,
+      4,
+      0.05405405405405406,
+      4,
+      0,
+      4,
+      [
+        0.013328947368421053,
+        0.10666666666666667
+      ]
+    ]
+  ],
+  "comparison_limits": "Broad two-sided 73/74-case pairs and own-list counts do not identify W0/W1 wins on a candidate's Over-selected opportunities. Count A/CatBoost 28-11 are different lists: their existing decided directions disagree six times. No Over-mask result or global winner inferred.",
+  "fallback": {
+    "A": "All 90 retained flags blank/unattributed per nominee; not learned-only validation",
+    "W0": "Saved incumbent",
+    "W1": "All current passing-TD rows tagged saved provider native; preserve exact fallback rule",
+    "void": "Not independently authenticated; no inferred DNP/zero"
+  },
+  "pending_exact_view": {
+    "status": "NOT_EXECUTED",
+    "need_fresh_forecast_join": false,
+    "input": "Already-frozen raw grades, source-indexed forecast map, canonical case order/identity/line/role/source and original saved clock fields",
+    "selection": "Per nominee, take every frozen side=OVER on W4-7 before inspecting gradability",
+    "membership": "Retain exact canonical case lists privately; hash versioned canonical sorted memberships for available, selected, decided, selected-unknown, baseline-abstain and each paired mask. Publicly return hashes/counts only.",
+    "controls": "Copy W0/W1 frozen OVER/UNDER/ABSTAIN and status onto each candidate list by existing case index; report wins/losses/unknown/push/void/unavailable/abstention separately",
+    "pairing": "Paired direction mask requires both decisions and a qualified known nonpush outcome; preserve baseline-abstention cases outside that denominator, without treating them as losses or forcing a side",
+    "separate_own_lists": "Retain each candidate and each baseline's own Over recommendation list separately; no borrowed-list selection claim",
+    "verification": "Independent owner-local representative/all-small-view check using actual permitted rows; a public hash or matching aggregate is not private-row reproduction",
+    "uncertainty": "If executed, reuse the existing frozen whole-game bootstrap definition; broad-panel intervals are not Over-mask intervals",
+    "exact_Over_mask_hashes": null,
+    "baseline_W0_W1_wins_on_candidate_Over_masks": null,
+    "retention": "Protected keys/clocks/row-level differences stay on the existing approved private route; C receives permitted aggregates and commitments. Peer inspection/admission scope must be explicit."
+  },
+  "earlier_five_week_evidence": {
+    "same_procedure_hashes": true,
+    "weeks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "binding": "reports/abc-championship/post-wave-5w-v1/A_FIVE_WEEK_QUALIFICATION_V3__pass_td.8a7171fd3457d16fc5fc4322c5db7b04537b8039ef998e1b8856269201ae3c9f.json.gz",
+    "status": "FIVE_SCORED_W1_W5_BLOCKS_ONLY_NOT_ADMISSION",
+    "scope": "Preserved separately. No pooling overlapping W4-5 or incompatible line/source products; does not by itself establish five active Over-selection weeks or primary admission."
+  },
+  "historical_commitment_warning": "Original 84-row W5-7 commitments in the frozen handoff precede the completed event admission. They are not current90-row/W4-7 or Over-policy membership commitments.",
+  "authority": {
+    "A_original_task": "COMPLETE_CLOSED_AND_PRESERVED",
+    "new_protected_view": "No active allocation identified in relevant A ledger and checked C current published pointers",
+    "action": "Deliver this handoff now; add one complete measured A-owned retained-view subrequest to C's consolidated request before protected calculation",
+    "no_closed_allowance_transfer": true
+  },
+  "preparation_scope": "Actual source bodies reopened and primitive headers/manifest checked only. No private row selection, new pair counts, membership hash calculation, model load, fit, inference, outcome regrade or source GET.",
+  "scientific_or_live_change": false
+}
