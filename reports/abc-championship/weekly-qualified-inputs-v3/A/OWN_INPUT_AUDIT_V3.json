@@ -1,0 +1,31 @@
+{
+  "A_existing_qualification": {
+    "W1_W6_explicit_INT_zeros": 111,
+    "games": 93,
+    "proved_played_QB_player_games": 211,
+    "reference": "https://github.com/NickNicky19/NFL-forecasting/blob/f322157e2aaf7faea81879e4f142fa6546bf3422/reports/accuracy-wave-20261026/CURRENT_SEASON_QB_SOURCE_COVERAGE.md",
+    "unknown_roster_slots": 304
+  },
+  "checks": [
+    "Modern passing_interceptions mapping preserves explicit zero",
+    "Separate source-qualified participation; missing/all-zero physical evidence remains unknown",
+    "Current roster membership is not copied backward or treated as participation",
+    "rush+rec requires both components; inherited anytime TD excludes passing TD; exact PPR unsupported"
+  ],
+  "current_gate": "Fresh exact source bodies with origin clocks, requested-week identities, component presence, latest eligible prior game and native7day history policy",
+  "disposition": "NO_NEW_A_BEHAVIOR_DEFECT_ESTABLISHED",
+  "input_version": "cutoff-features-v2-audit-clockunit-20261105",
+  "new_feature_contract": false,
+  "new_model_loads": 0,
+  "new_regrades": 0,
+  "new_source_GETs": 0,
+  "schema_version": "A-WEEKLY-OWN-INPUT-AUDIT-v3",
+  "source_contract": "permitted-nfl-source-features-v1-20261023",
+  "successor_required_if_behavior_changes": true,
+  "website_corpus": {
+    "cases": 88,
+    "explicit_INT_zeros": 48,
+    "positive_outcomes": 40,
+    "use": "SELECTED_GRADING_PROVENANCE_ONLY"
+  }
+}
