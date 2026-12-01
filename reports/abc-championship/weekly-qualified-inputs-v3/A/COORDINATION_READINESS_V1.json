@@ -1,0 +1,206 @@
+{
+  "A_commit": "19edc607cf7f8ff534d3b405cbc47a464cf20051",
+  "C_commit": "39955f55b4eb4de2c74763b845330551a9af934b",
+  "C_generic_allocation": "Notadopted; doesnotopenanAaccountoraddtoitsseparateproposal",
+  "NFL_forecasts": 0,
+  "actual_C_ack": null,
+  "choices_already_frozen_before_deadline": true,
+  "common_policy_id": "COMMON-ASOF-T30-ISSUE-T15-v1",
+  "historical_Over": "UNGRANTED_SEPARATE",
+  "history_lag": "Entire REG week latestkickoff+7days; actual source observation clocks additionally required; static2019-2025 weights only with exact trained contract",
+  "model_choice_deadline_utc": "2026-12-03T19:15:00Z",
+  "native_clocks": "rawreceipts<=S<=featurepersistenceF<=issueI<=privatepersistenceP<declaredQ; immutable server<=Cdeadline; preserve actual expiry",
+  "native_expiry": "Existing hostedCountA capture expiresatQ; do not extend it or substitute13products into original18capture. Early publicreadback beforeactualexpiry required forcurrentconsumption. Cmustaccept nativehorizon/expiry forprimarycomparison.",
+  "new_fits": 0,
+  "new_football_GETs": 0,
+  "new_private_readiness": "PARTIAL_NOT_FULLY_REOPENED",
+  "primary_origins": [
+    {
+      "away": "KC",
+      "cutoff_Chicago": "2026-12-03T18:45:00-06:00",
+      "cutoff_UTC": "2026-12-04T00:45:00Z",
+      "deadline_Chicago": "2026-12-03T19:00:00-06:00",
+      "deadline_UTC": "2026-12-04T01:00:00Z",
+      "game": "2026_13_KC_LA",
+      "historical_training_query_sets_compatible_at_prep_cutoff": true,
+      "home": "LA",
+      "kickoff_Chicago": "2026-12-03T19:15:00-06:00",
+      "kickoff_UTC": "2026-12-04T01:15:00Z",
+      "maximum_M3_expiry_Chicago": "2026-12-03T19:10:00-06:00",
+      "maximum_M3_expiry_UTC": "2026-12-04T01:10:00Z",
+      "native_event": "401873096",
+      "panel": "PRIMARY_FIRST_GAME",
+      "prepare_Chicago": "2026-12-03T18:15:00-06:00",
+      "prepare_UTC": "2026-12-04T00:15:00Z",
+      "season": 2026,
+      "week": 13
+    },
+    {
+      "away": "MIN",
+      "cutoff_Chicago": "2026-12-10T18:45:00-06:00",
+      "cutoff_UTC": "2026-12-11T00:45:00Z",
+      "deadline_Chicago": "2026-12-10T19:00:00-06:00",
+      "deadline_UTC": "2026-12-11T01:00:00Z",
+      "game": "2026_14_MIN_NE",
+      "historical_training_query_sets_compatible_at_prep_cutoff": true,
+      "home": "NE",
+      "kickoff_Chicago": "2026-12-10T19:15:00-06:00",
+      "kickoff_UTC": "2026-12-11T01:15:00Z",
+      "maximum_M3_expiry_Chicago": "2026-12-10T19:10:00-06:00",
+      "maximum_M3_expiry_UTC": "2026-12-11T01:10:00Z",
+      "native_event": "401873109",
+      "panel": "PRIMARY_FIRST_GAME",
+      "prepare_Chicago": "2026-12-10T18:15:00-06:00",
+      "prepare_UTC": "2026-12-11T00:15:00Z",
+      "season": 2026,
+      "week": 14
+    }
+  ],
+  "private_body_receipt": "NOT_ESTABLISHED;publicdiscoveryisnotprivatebodydelivery",
+  "products": [
+    {
+      "A_challengers": [],
+      "A_functional": "binary_probability",
+      "A_primary": "anytime_td__LEAF_CDF",
+      "C_functional": "probability",
+      "C_reporting_nominee": "anytime_td__CATBOOST_MEDIUM",
+      "category": "anytime_td",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": null,
+      "A_primary": null,
+      "C_functional": "median",
+      "C_reporting_nominee": "nick-chart-ppr-v1__RESPONSE_CDF",
+      "category": "nick-chart-ppr-v1",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_mean",
+      "A_primary": "pass_att__LEAF_CDF",
+      "C_functional": "mean_objective_point",
+      "C_reporting_nominee": "pass_att__COUNT_A_MEAN",
+      "category": "pass_att",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_mean",
+      "A_primary": "pass_cmp__LEAF_CDF",
+      "C_functional": "mean_objective_point",
+      "C_reporting_nominee": "pass_cmp__CATBOOST_MEDIUM",
+      "category": "pass_cmp",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_mean",
+      "A_primary": "pass_int__LEAF_CDF",
+      "C_functional": "mean",
+      "C_reporting_nominee": "pass_int__LEAF_CDF",
+      "category": "pass_int",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [
+        "pass_td__CATBOOST_MEDIUM",
+        "pass_td__LEAF_CDF"
+      ],
+      "A_functional": "point_mean",
+      "A_primary": "pass_td__COUNT_A_MEAN",
+      "C_functional": "mean_objective_point",
+      "C_reporting_nominee": "pass_td__COUNT_A_MEAN",
+      "category": "pass_td",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_median",
+      "A_primary": "pass_yd__LEAF_CDF",
+      "C_functional": "mae_objective_point",
+      "C_reporting_nominee": "pass_yd__HGB_MAE_DIRECT",
+      "category": "pass_yd",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_mean",
+      "A_primary": "rec__LEAF_CDF",
+      "C_functional": "median",
+      "C_reporting_nominee": "rec__LEAF_CDF",
+      "category": "rec",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_median",
+      "A_primary": "rec_yd__LEAF_CDF",
+      "C_functional": "mean",
+      "C_reporting_nominee": "rec_yd__LEAF_CDF",
+      "category": "rec_yd",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_mean",
+      "A_primary": "rush_att__LEAF_CDF",
+      "C_functional": "mean",
+      "C_reporting_nominee": "rush_att__BACKFIELD_CDF",
+      "category": "rush_att",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_median",
+      "A_primary": "rush_rec_yd__LEAF_CDF",
+      "C_functional": "mean",
+      "C_reporting_nominee": "rush_rec_yd__RESPONSE_CDF",
+      "category": "rush_rec_yd",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    },
+    {
+      "A_challengers": [],
+      "A_functional": "point_median",
+      "A_primary": "rush_yd__LEAF_CDF",
+      "C_functional": "median",
+      "C_reporting_nominee": "rush_yd__LEAF_CDF",
+      "category": "rush_yd",
+      "status": "A frozenexecutablechoicescontrol; C historicalnomineesretained; Cmappingackpending"
+    }
+  ],
+  "public_ack_request": "https://github.com/NickNicky19/NFL-forecasting/pull/1#issuecomment-7326090223",
+  "restoration": "COMPLETE_17649073_ORIGINAL_BYTES",
+  "review_scope": "Readonlynativeinterfaces/account/roster and concretecodeissues; no actualCack/privatebodyreceipt/NFL reproduction",
+  "roster_unchanged": true,
+  "schema_version": "A-WEEKLY-V3-COORDINATION-READINESS-v1",
+  "software_checks": "23fictionaltechnicalchecks; noNFLrun",
+  "source_query_supplier": {
+    "feature_code_sha256": "c3dcc6f3dd3cf019b358ffc86434e2659351c0aeb60c00256ab23be2039a4ade",
+    "feature_version": "cutoff-features-v2-audit-clockunit-20261105",
+    "fresh_bodies": [
+      "players.parquet",
+      "schedules.csv",
+      "roster_weekly_2026.parquet",
+      "stats_player_week_2026.parquet"
+    ],
+    "license": "Reuse already-qualified license body/receipt; no unaccounted fifth GET",
+    "native_freshness_seconds": {
+      "players": 604800,
+      "roster": 86400,
+      "schedule": 86400,
+      "statistics": 86400
+    },
+    "owner": "A root research producer/protected executor NickNicky19",
+    "packet_state": "NOT_YET_CAPTURED_QUALIFIED_OR_REOPENED",
+    "projection": "Source-S=maxactualobservation/asof; preserve declared native-query Q separately; require original rawbody/decodedprojection witness and original full identity/quarantine/coverage sidecar",
+    "query": "weekly_current_query.build_current_queries; exact GSIS/Sleeper/team/game bridge",
+    "query_code_sha256": "9a41a6c1ce606b4b3c1c1114867fd2d961eef47ffc2e360a663017365e105dff",
+    "source": "operational_sources.acquire_operational_history; existing permitted original source route",
+    "source_code_sha256": "0c79adea3eb0feb9c5f634f48e546578ed3632e4d20dfdd05dc323c523dafc3c",
+    "source_policy_sha256": "e7f54213218031c978c766af7a1a3b22a57c2a424b51f62056742162154fe441"
+  },
+  "state": "C_ACK_PENDING_NO_FORECAST_EXECUTION",
+  "technical_code": "nfl_lab/weekly_v3_execution_bindings.py"
+}
